@@ -1,0 +1,30 @@
+{
+  "providers": {
+    "lab": {
+      "name": "Lab local inference (relay -> llama.cpp / vLLM)",
+      "baseUrl": "__PI_BASE_URL__",
+      "api": "openai-completions",
+      "apiKey": "lab-dummy-key",
+      "compat": {
+        "supportsStore": false,
+        "supportsDeveloperRole": false,
+        "supportsReasoningEffort": false,
+        "supportsUsageInStreaming": true,
+        "maxTokensField": "max_tokens",
+        "thinkingFormat": "qwen-chat-template"
+      },
+      "models": [
+        {
+          "id": "__PI_MODEL__",
+          "name": "lab-model (local Qwen, served under one alias)",
+          "reasoning": true,
+          "input": ["text"],
+          "contextWindow": __PI_CONTEXT__,
+          "maxTokens": __PI_MAX_TOKENS__,
+          "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 },
+          "samplingParams": { "temperature": 0.7, "top_p": 0.8, "top_k": 20 }
+        }
+      ]
+    }
+  }
+}

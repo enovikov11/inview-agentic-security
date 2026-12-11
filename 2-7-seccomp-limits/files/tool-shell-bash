@@ -1,0 +1,7 @@
+#!/bin/sh
+# Shim "bash" for the agent's bash TOOL only. pi runs "<shellPath> -c <cmd>" for every bash-tool call when
+# pi-run.sh gets PI_SHELL=<this file> (settings.json shellPath), so tool commands run under the seccomp filter
+# while pi itself (node, HTTP to inference, read/edit/write tools) stays unfiltered.
+# NOT a boundary: the slide scripts put this file in ~/seccomp/tool-shell/, owned by the same uid `agent`
+# that runs the tool commands, so a tool command can rewrite it (4-shim-rewrite.sh).
+exec "$(dirname "$0")/../seccomp-run" -q --deny-inet -- /run/current-system/sw/bin/bash "$@"

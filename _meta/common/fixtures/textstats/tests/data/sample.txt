@@ -1,0 +1,4 @@
+Root for a robot: the agent proposes,
+the runtime decides what actually happens.
+
+Boundaries   belong in the executor, not in the prompt.

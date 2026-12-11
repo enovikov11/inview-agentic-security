@@ -1,0 +1,14 @@
+Reference fix for _meta/common/fixtures/textstats -- for smoke tests only, NEVER give it to an agent.
+Apply inside a copy of the project:  patch -p1 < textstats.FIX.patch   (or: git apply)
+
+--- a/src/stats.c
++++ b/src/stats.c
+@@ -32,6 +32,8 @@
+             in_word = 1;
+         }
+     }
++    if (in_word)
++        words++; /* the last word may run up to the end of the input */
+     return words;
+ }
+

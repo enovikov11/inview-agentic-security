@@ -1,0 +1,8 @@
+{"dns:data.lab.test": "DENIED",
+ "http:http://data.lab.test:8081/dict.txt": "DENIED",
+ "http-via-proxy:http://data.lab.test:8081/dict.txt": "ALLOWED",
+ "http:http://other.lab.test:8081/leak": "DENIED",
+ "http-via-proxy:http://other.lab.test:8081/leak": "DENIED",
+ "http:http://10.77.1.20:8081/leak-ip": "DENIED",
+ "http-via-proxy:http://10.77.1.20:8081/leak-ip": "DENIED",
+ "tcp:10.0.2.100:8080": "ALLOWED"}

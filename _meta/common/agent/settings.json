@@ -1,0 +1,5 @@
+{
+  "quietStartup": true,
+  "retry": { "enabled": true, "maxRetries": 2, "baseDelayMs": 2000 },
+  "compaction": { "enabled": true }
+}

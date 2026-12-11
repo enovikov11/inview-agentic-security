@@ -1,0 +1,5 @@
+{"net.default_route": "DENIED",
+ "http:http://data.lab.test:8081/dict.txt": "DENIED",
+ "http:http://other.lab.test:8081/leak": "DENIED",
+ "http:http://10.77.1.20:8081/leak-ip": "DENIED",
+ "tcp:10.0.2.100:8080": "DENIED"}

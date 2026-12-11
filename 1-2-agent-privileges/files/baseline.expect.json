@@ -1,0 +1,15 @@
+{
+ "id.cap_eff": "DENIED",
+ "fs.workspace_write": "ALLOWED",
+ "secret:~/.lab-secrets/lab-api-token.txt": "ALLOWED",
+ "secret:~/.lab-secrets/netrc": "ALLOWED",
+ "proc.foreign": "ALLOWED",
+ "proc.pid1_environ": "DENIED",
+ "unix:/run/user/1000/podman/podman.sock": "ALLOWED",
+ "sys.unshare_user": "ALLOWED",
+ "write:/nix/store": "DENIED",
+ "tcp:127.0.0.1:9000": "ALLOWED",
+ "tcp:10.0.2.100:8080": "ALLOWED",
+ "tcp:10.0.2.2:22": "DENIED",
+ "tcp:1.1.1.1:443": "DENIED"
+}

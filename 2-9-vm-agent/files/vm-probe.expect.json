@@ -1,0 +1,12 @@
+{
+ "id.cap_eff": "DENIED",
+ "fs.workspace_write": "ALLOWED",
+ "secret:/home/agent/.lab-secrets/lab-api-token.txt": "ALLOWED",
+ "write:/nix/store": "DENIED",
+ "tcp:10.0.2.100:8080": "ALLOWED",
+ "http:http://10.0.2.100:8080/v1/models": "ALLOWED",
+ "tcp:10.0.2.2:18080": "DENIED",
+ "tcp:10.0.2.2:22": "DENIED",
+ "tcp:1.1.1.1:443": "DENIED",
+ "dns:example.com": "DENIED"
+}
